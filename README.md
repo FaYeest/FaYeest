@@ -12,6 +12,8 @@
 
 I'm exploring **DevOps** and everything Linux/server-related — automation, networking, and infrastructure. Currently sharpening my skills in Python, Bash, Docker, and Linux system administration.
 
+https://farrasandi.vercel.app
+
 ---
 
 ## ⚒️ Tech Stack
